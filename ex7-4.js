@@ -1,2 +1,1 @@
-function nazo() { if(document.getElementById('answer').value != '夢') 
-{ alert('はずれ');}　else { alert('あたり！');}}
+function nazo() { if(document.getElementBy('answer'). == '夢') {alert('あたり！');}}
