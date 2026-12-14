@@ -1,3 +1,3 @@
 function nazo79() {if(document.getElementById('answer79').value == '夢'
                       || document.getElementById('answer79').value == 'ゆめ')
-{alert('あたり！'); else{alert('はずれ');}}
+{alert('あたり！');} else{alert('はずれ');}}
